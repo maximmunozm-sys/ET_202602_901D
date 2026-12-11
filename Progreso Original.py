@@ -16,6 +16,15 @@ catalogo={
     'AL006': [8990, 7]
 }
 
+def consultar_titulo(codigo, datos):
+    titulo=input("Ingrese titulo del Album: ")
+    if codigo not in albumes:
+        print("No se a encontrado aquel album, ingrese el titulo del album correspondiente.")
+
+def validar_genero(codigo):
+    genero=input("Ingrese nombre de genero: ")
+    if codigo not in albumes:
+        print("No existe ese genero, ingrese un genero existente.")
 
 def leer_opcion():
     try:
@@ -34,6 +43,20 @@ while True:
         print("4. Agregar album")
         print("5. Eliminar album")
         print("6. Salir")
+        opcion=int(input("Elija una opcion: "))
+
+        if opcion==1:
+            print("hola")
+        elif opcion==2:
+            print("halo")
+        elif opcion==3:
+            print("Halo")
+        elif opcion==4:
+            print("Halo")
+        elif opcion==5:
+            print("Haloo")
+        else:
+            print("GRACIAS POR OCUPAR EL SISTEMA.")
+            break
     except ValueError:
         print("Ingrese un numero entero como es pedido.")
-        
